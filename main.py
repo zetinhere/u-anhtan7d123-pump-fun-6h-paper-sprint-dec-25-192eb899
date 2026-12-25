@@ -30,29 +30,29 @@ import makefun_bot  # noqa: E402
 SOL = 1_000_000_000
 
 # --- entry band & flow gates ---
-MIN_AGE = 6                # slots; skip the create-block sniper scrum
-MAX_AGE = 300              # slots; older curves have spent their move
-MIN_RESERVE = 3.0          # SOL real reserves: liquidity + ticket room
-MAX_RESERVE = 55.0         # SOL; beyond this the curve is nearly done
-RECENT = 30                # slots, acceleration comparison window
-MIN_RECENT_NET = 0.8       # SOL net buying in the recent window
+MIN_AGE = 25               # slots; let the create-block scrum settle first
+MAX_AGE = 80               # slots; older curves have spent their move
+MIN_RESERVE = 8.0          # SOL real reserves: liquidity + ticket room
+MAX_RESERVE = 30.0         # SOL; beyond this upside no longer pays fees
+RECENT = 15                # slots, acceleration comparison window
+MIN_RECENT_NET = 3.0       # SOL net buying in the recent window
 MIN_ACCEL = 0.0            # recent net must exceed prior-window net by this
-MIN_BUY_SHARE = 0.72       # buy vol / total vol in recent window
-MIN_BUYERS = 6             # distinct buyers in recent window
-MAX_TOP_SHARE = 0.42       # largest buyer share of recent buy vol
+MIN_BUY_SHARE = 0.88       # buy vol / total vol in recent window
+MIN_BUYERS = 12            # distinct buyers in recent window
+MAX_TOP_SHARE = 0.32       # largest buyer share of recent buy vol
 MAX_CREATOR_BUY = 2.5      # SOL; creator is not the whole crowd
 
 # --- sizing: score-scaled stake ---
-BASE_STAKE = 0.18          # SOL at score 0
+BASE_STAKE = 0.35          # SOL at score 0 (gates are strict; size up)
 MAX_STAKE = 0.65           # SOL ceiling per coin
 BUY_SLIP = 700
 SELL_SLIP = 4000
 
 # --- exits on liquidation value / cost ---
-TAKE_PROFIT = 1.38
-STOP_LOSS = 0.90
+TAKE_PROFIT = 1.18
+STOP_LOSS = 0.95
 TRAIL_ARM = 1.12
-TIME_STOP = 110            # slots
+TIME_STOP = 40             # slots
 TIME_STOP_MAX = 1.05
 FADE_NET = -1.2            # SOL net in last 20 slots while not up
 FADE_MIN_HOLD = 15

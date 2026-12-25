@@ -5,7 +5,7 @@
 ![reward](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899/zetinhere/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899/reward.svg)
 
 Deterministic paper-trading bot for the [make.fun](https://make.fun) pump.fun
-replay. It joins only young curves inside a 3-55 SOL reserve band where net
+replay. It joins only young curves inside a 8-30 SOL reserve band where net
 buying is accelerating, buyers are broad with no dominant whale, sellers are
 scarce, and the creator has not sold. Stake scales with a velocity / breadth /
 depth score. Exits: wide take-profit, tight stop, a trailing stop that
