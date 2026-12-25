@@ -7,7 +7,7 @@ Thesis: a fresh curve is only worth joining in a narrow reserve band --
 deep enough that a meaningful ticket fits under the order cap and the
 exit has liquidity, shallow enough that remaining upside dwarfs the
 ~2.5% round-trip curve fees. Inside that band we demand *accelerating*
-flow: net buying in the last 30 slots must beat the prior 30, buyers
+flow: net buying in the last 15 slots must beat the prior 15, buyers
 must be broad (many distinct wallets, no dominant whale), sellers must
 be scarce, and the creator must not have sold. Stake scales with a
 composite score (flow velocity, breadth, reserve depth) instead of a
